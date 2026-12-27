@@ -27,7 +27,7 @@ So I dropped out and joined a nearby government school. At the time, it felt lik
 
 During the first phase of Class 10, the Tamil Nadu government launched the **Tamil Nadu Model Schools** scheme—38 residential government schools, one in every district, equipped with smart classrooms, labs, libraries, hostels, and focused coaching for JEE, NEET, CUET, CLAT, and NIFT.
 
-The Tamil Nadu Education Department shortlisted students through the EMIS portal, district-level baseline assessments, and reservation norms. Honestly, I still don't know how I got picked. I wasn't the rank-1 topper in my class, and I didn't fall under a marginalized reservation category. Somehow, my name made it through.
+The Tamil Nadu Education Department and Model School Society shortlisted students through the EMIS (Education Management Information System, Tamil Nadu’s official school and student tracking portal) based on reservation norms, as well as achievements in sports, arts, and other areas. 
 
 At the Model School, alongside academics and JEE preparation, we had to choose between CLAT and Design. I chose **CLAT**. In November of Class 11, the CLAT team ran two mock tests to select students for a one-month summer camp in Ranipet district. I got in.
 
